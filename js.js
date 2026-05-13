@@ -13,8 +13,6 @@ editerror.className="editerror";
 let deleteAll = document.getElementById("delAll");
 delAll.addEventListener("click", allDel);
 
-
-
 function addFriend(e){
     e.preventDefault();
     
@@ -43,26 +41,18 @@ let editBTN = document.createElement("input");
 editBTN.type="button";
 editBTN.addEventListener("click", editFunction);
 editBTN.value ="ändra";
-
-
 nameInput.disabled = "true";
 phoneInput.disabled = "true";
-
 let friendconatiner = document.createElement("div");
-
-
 friendconatiner.append( nameInput ,phoneInput,delBTN,editBTN);
 liElement.append(friendconatiner);
 listContainer.append(liElement);
-
 formID.append(noValuMsg);
 listContainer.append(editerror);
 
 if (nameAdd.value == ""||phoneAdd.value == "") {
     noValuMsg.innerHTML = "vänligen fyll i alla fält";
     liElement.remove();
-
-
 } else {
     noValuMsg.innerHTML = "";
 
@@ -70,8 +60,6 @@ if (nameAdd.value == ""||phoneAdd.value == "") {
 
 function editFunction(e) {
     e.preventDefault();
-
-
     if (nameInput.value == ""||phoneInput.value == "") {
 
         editerror.innerHTML = "vänligen fyll i alla fält";
@@ -81,7 +69,6 @@ function editFunction(e) {
     } else {
         editerror.innerHTML = "";
     }
-
    
     if (nameInput.disabled) {
         nameInput.disabled = false;
@@ -98,32 +85,16 @@ function editFunction(e) {
     else {
         phoneInput.disabled = true;
     }
-
-
-
-
 };
 
 }
-
     function delFunction(e) { 
-        
         e.preventDefault();
-        
         e.srcElement.parentNode.parentNode.remove();
-
 };
-
-
-
 
 function allDel(e){
     e.preventDefault();
-    
     UlList.innerHTML="";
 };
-
-
-
-
 delAll.addEventListener("click", allDel);
