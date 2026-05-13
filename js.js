@@ -117,24 +117,11 @@ function editFunction(e) {
 
 
 
-
-
-
-
-
-
-
-
-
 function allDel(e){
     e.preventDefault();
     
     UlList.innerHTML="";
 };
-
-
-
-
 
 
 
